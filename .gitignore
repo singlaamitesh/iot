@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+venv/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Arduino build artifacts
+*.hex
+*.elf
+build/
+.cache/
+
+# Logs
+*.log
+
+# Images (optional keep) - comment out if you want them tracked
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+
+# Misc
+.idea/
